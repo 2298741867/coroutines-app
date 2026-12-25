@@ -1,5 +1,4 @@
 import gradio as gr
-
 from client import check_api_health, make_login_request
 
 

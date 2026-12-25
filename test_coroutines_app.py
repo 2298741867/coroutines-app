@@ -1,7 +1,7 @@
 import json
 import unittest
-import httpx
 
+import httpx
 from client import check_api_health, make_login_request
 
 
