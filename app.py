@@ -1,4 +1,5 @@
 import gradio as gr
+
 from client import check_api_health, make_login_request
 
 
@@ -11,7 +12,9 @@ def build_demo() -> gr.Blocks:
         health_btn.click(fn=check_api_health, outputs=health_out)
 
         with gr.Row():
-            user_box = gr.Textbox(label="Username", placeholder="Enter username", value="")
+            user_box = gr.Textbox(
+                label="Username", placeholder="Enter username", value=""
+            )
             pass_box = gr.Textbox(
                 label="Password",
                 type="password",
